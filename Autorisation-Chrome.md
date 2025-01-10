@@ -1,6 +1,6 @@
-# Accéder à la Freebox depuis Chrome  
+# Afin que l'extension fonctionne dans Chrome  
 
-Afin que l'extension fonctionne dans Chrome, il va falloir suivre ces étapes : 
+Il faut autoriser Chrome à accéder à la Freebox, et pour cela il va falloir suivre ces étapes : 
 1. Vous rendre sur <a href="https://mafreebox.freebox.fr" target="_blank">https://mafreebox.freebox.fr</a>  
 2. Accepter le certificat en suivant ces étapes :   
    a) Cliquer sur **"Paramètres Avancées"**   
