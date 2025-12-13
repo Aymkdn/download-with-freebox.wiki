@@ -1,0 +1,3 @@
+Pour réussir à télécharger un fichier depuis YGG, je dois préciser le domaine actuel (e.g. "https://www.yggtorrent.top") dans le fichier [manifest.json](https://github.com/Aymkdn/download-with-freebox/blob/main/manifest.json).
+
+Si vous essayez de télécharger un torrent depuis YGG et que cela ne fonctionne pas, c'est sûrement parce que le domaine n'est pas inscrit dans le [manifest.json](https://github.com/Aymkdn/download-with-freebox/blob/main/manifest.json). Dans ce cas, merci [de me prévenir](https://github.com/Aymkdn/download-with-freebox/issues/new) afin que je mette à jour l'extension avec leur nouveau nom de domaine !
